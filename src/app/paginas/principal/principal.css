@@ -1,0 +1,26 @@
+.cuerpo_1{
+  display: flex;
+  flex-direction: row;
+
+  justify-content: space-between;
+  align-items: start;
+}
+
+.cuerpo_tareas{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
+  grid-template-rows: 1fr;
+  gap: 3rem;
+
+  text-align: center;
+}
+
+.tarjeta_tarea{
+   border: 1px solid black;
+   border-radius: 5px;
+}
+
+/*Clase para maquetar el calendario*/
+.demo-inline-calendar-card {
+  width: 300px;
+}

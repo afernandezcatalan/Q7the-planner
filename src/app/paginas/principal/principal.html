@@ -1,0 +1,62 @@
+<p>principal works!</p>
+
+<h2>Listado de tareas</h2>
+
+  <section class="cuerpo_1">
+
+      <!-- calendario angular material -->
+      <div class="demo-inline-calendar-card">
+        <h3>Tareas de hoy</h3>
+        <mat-card>
+          <mat-calendar [(selected)]="fechaSeleccionada" />
+        </mat-card>
+        <p>Fecha seleccionada: {{ fechaSeleccionada() }}</p>
+
+      </div>
+
+      <!--Tabla de tareas pendientes-->
+      <div aria-label="Tabla con tareas pendientes ordenadas por prioridad">
+        <p>Tabla con tareas pendientes - Componente</p>
+        <table>
+          <thead>
+            <td>Tarea</td>
+            <td>Prioridad</td>
+          </thead>
+          <tr>
+            <td>Tarea 1</td>
+            <td>Alta</td>
+          </tr>
+        </table>
+
+      </div>
+
+  </section>
+  <h4>Mensaje motivador</h4>
+
+  <section class="cuerpo_tareas">
+
+    <article class="tarjeta_tarea">
+      <h5>TO DO</h5>
+      <img src="" alt="Tareas por hacer">
+      <h6>Texto de tareas por hacer</h6>
+      <p>Otro tipo de texto</p>
+      <button>Ver más</button>
+    </article>
+
+    <article class="tarjeta_tarea">
+      <h5>TO DO</h5>
+      <img src="" alt="Tareas por hacer">
+      <h6>Texto de tareas por hacer</h6>
+      <p>Otro tipo de texto</p>
+      <button>Ver más</button>
+    </article>
+
+    <article class="tarjeta_tarea">
+      <h5>TO DO</h5>
+      <img src="" alt="Tareas por hacer">
+      <h6>Texto de tareas por hacer</h6>
+      <p>Otro tipo de texto</p>
+      <button>Ver más</button>
+    </article>
+
+  </section>

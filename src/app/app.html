@@ -1,10 +1,16 @@
-<!-- calendario angular material -->
-<div class="demo-inline-calendar-card">
-  <mat-card>
-    <mat-calendar [(selected)]="fechaSeleccionada" />
-  </mat-card>
-  <p>Fecha seleccionada: {{ fechaSeleccionada() }}</p>
+<div class="principal">
+  <app-cabecera></app-cabecera>
+  <app-menu></app-menu>
+
+
+<main class="cuerpo">
+<!--Router outlet se sustituye por cada página que se carga-->
+<router-outlet />
+
+</main>
+
+<footer class="pie">
+<p>2º DAW - DWEC | Desarrollado por Alicia Fernandez &copy;</p>
+</footer>
 
 </div>
-
-<router-outlet />
